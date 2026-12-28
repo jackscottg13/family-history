@@ -356,7 +356,7 @@ nx.onclick=function(){ix++;if(ix>=set.length)finish();else ask()};
 function finish(){play.hidden=true;end.hidden=false;
 res.textContent=score+' out of '+set.length;
 var m;
-if(score===set.length)m='Perfect. You either read every word or you were there.';
+if(score===set.length)m='Perfect! Hmm, how old are you?';
 else if(score>=8)m='Nearly all of it. Someone has been paying attention.';
 else if(score>=6)m='Solid. Better than most of the family would manage cold.';
 else if(score>=4)m='Respectable. The next set is different, if you want another go.';
